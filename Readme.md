@@ -62,6 +62,12 @@ Just open index.html in your browser — no build tools required.
 
 ---
 
+## 📷 Screenshots
+
+![Full Page](screenshot.png)
+
+---
+
 ## 🌐 Demo Preview
 🔗 *Live Demo:* (https://mehdi-dev-sudo.github.io/Professional-Skills-Portfolio/)
 
