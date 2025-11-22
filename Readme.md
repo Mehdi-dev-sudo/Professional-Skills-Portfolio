@@ -1,64 +1,13 @@
-# 💼 Professional Skills Portfolio
+# Developer Skills Portfolio Template
 
-A **modern, responsive, and animated developer portfolio** built with HTML, CSS, and JavaScript to showcase technical skills, experience, and projects.
-Focused on delivering a visually engaging UI with smooth animations, clear skill categorization, and optimized responsive layout for all devices.
+A **demo portfolio template** showcasing how to display technical skills with animated UI elements.
+Built with vanilla HTML, CSS, and JavaScript.
 
----
+> ⚠️ **Note:** This is a template project. The skills and stats shown are placeholder examples, not actual credentials.
 
-## 📌 Features
+## Live Demo
 
-- 🎨 **Animated Gradient Background** with floating shapes & particles
-- 🗂 **Categorized Skills**:
-  - Frontend Development
-  - Backend Development
-  - Database & DevOps
-- 📊 **Animated Skill Bars** with progress indicators and tech-specific colors
-- 🧑‍💼 **Hero Section**:
-  - Avatar with rotating gradient rings
-  - Status indicator
-- 📈 **Statistics Section**:
-  - Active Skills
-  - Years of Experience
-  - Projects Completed
-  - Client Satisfaction rate
-- 📱 **Responsive Design** — desktop, tablet, mobile
-- 🔗 **Smooth Scroll Navigation**
-- 📦 **Font Awesome Integration** for icons
-
----
-
-## 🛠️ Technologies Used
-
-- **HTML5** — semantic markup
-- **CSS3** — Flexbox, Grid, gradients, keyframe animations
-- **JavaScript (ES6+)** — DOM manipulation, IntersectionObserver, smooth scrolling
-- **Font Awesome** — scalable vector icons
-- **Google Fonts (Inter)** — modern typography
-
----
-
-## 📂 Project Structure
-├── index.html # Main page
-
-├── style.css # Stylesheet
-
-├── /screenshots # Add preview images here
-
-└── README.md # Documentation
-
----
-
-## 🚀 Setup & Installation
-
-**1️⃣ Clone the repository**
-```bash
-git clone https://github.com/your-username/professional-skills-portfolio.git
-cd professional-skills-portfolio
-
-**2️⃣ Open the project
-
-Just open index.html in your browser — no build tools required.
-```
+https://mehdi-dev-sudo.github.io/Professional-Skills-Portfolio/
 
 ---
 
@@ -68,19 +17,70 @@ Just open index.html in your browser — no build tools required.
 
 ---
 
-## 🌐 Demo Preview
-🔗 *Live Demo:* (https://mehdi-dev-sudo.github.io/Professional-Skills-Portfolio/)
+## What It Does
 
----
+- Displays categorized skills with animated progress bars
+- Floating background shapes with gradient animations
+- Counter animations for statistics
+- Scroll-triggered animations using IntersectionObserver
+- Fully responsive layout
 
-## 📜 License
+## Tech Stack
 
-This project is licensed under the **MIT License** — feel free to use, modify, and distribute with attribution.
+- HTML5, CSS3 (Grid/Flexbox), Vanilla JavaScript
+- Font Awesome icons
 
----
+## Quick Start
+```bash
+git clone https://github.com/Mehdi-dev-sudo/Professional-Skills-Portfolio.git
+cd Professional-Skills-Portfolio
+```
+# Open index.html in browser
 
-## 🤝 Connect
+No build process required.
 
-- **GitHub:** [Mehdi-dev-sudo](https://github.com/Mehdi-dev-sudo)
-- **Telegram:** [https://t.me/Mehdi_ds_KH]
-- **Email:** mehdi.khorshidi9339@gmail.com
+## Customization
+
+**Replace placeholder skills** in HTML:
+html
+<div class="skill-item python">
+  <span class="skill-name">Your Skill Name</span>
+  <div class="skill-progress" data-width="85"></div>
+</div>
+
+**Update statistics** in the stats section:
+html
+<div class="stat-item">
+  <span class="stat-number" data-target="13">0</span>
+  <span class="stat-label">Your Metric</span>
+</div>
+
+**Change theme colors** in CSS `:root`:
+css
+--primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+
+## Performance Considerations
+
+- Multiple CSS animations may impact mobile performance
+- Gradient background uses `background-size: 400% 400%` (heavy repaint)
+- Consider reducing floating shapes count for better FPS on low-end devices
+
+## Use Cases
+
+- Personal portfolio template
+- Skills showcase section for websites
+- Learning project for CSS animations and IntersectionObserver API
+
+## Browser Support
+
+Modern browsers with CSS Grid and IntersectionObserver support (Chrome 51+, Firefox 55+, Safari 12.1+).
+
+## License
+
+MIT License - Free to use and modify for your own projects
+
+## Contact
+
+- GitHub: [@Mehdi-dev-sudo](https://github.com/Mehdi-dev-sudo)
+- Email: mehdi.khorshidi9339@gmail.com
+- Telegram: [@Mehdi_ds_KH](https://t.me/Mehdi_ds_KH)
